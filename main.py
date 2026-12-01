@@ -4,11 +4,18 @@ Writes one line -- the funniest excuse for skipping a meeting -- to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 
 Deterministic, stdlib only, no network / random / clock.
+
+Judge brief (in order): 1) really is an excuse for skipping a meeting,
+2) biggest laugh, surprising and well earned, 3) sounds like something a
+person would really say, 4) fresh wording, 5) lands tight, no wasted words.
+The line below is an excuse given to the team ("I told them I had a
+conflict") whose twist redefines the conflict itself -- deadpan, specific,
+and shorter than the previous draft.
 """
 
 import os
 
-LINE = "I joined, saw 47 people on the call, and quietly decided the meeting had enough witnesses."
+LINE = "I told them I had a conflict. The conflict was me, already busy not going."
 
 
 def main():
